@@ -62,6 +62,7 @@ because you have to say the words out loud.
 | `/yt-seo` | The description, the tags that are worth having, and the three queries this should win. |
 | `/yt-chapters` | Chapters from a transcript, validated against YouTube's own rules so they render. |
 | `/yt-audit` | The whole channel, ending in ONE fix rather than twenty. |
+| `/yt-research` | A company or ticker into a fact sheet: prices, SEC filings, financials and news, every number tagged with its source. `/yt-script` builds on it. |
 
 ## The six tools
 
@@ -75,6 +76,7 @@ python3 skills/yt-edit/deadair.py transcript.srt               # edit decision l
 python3 skills/yt-chapters/chapters.py transcript.srt          # validated chapters
 python3 skills/yt-retention/retention.py retention.csv         # where they left, and why
 python3 skills/yt-viral/swipe.py collected.json --min 2.0      # outliers by own-channel multiple
+python3 skills/yt-research/research.py run ASML.AS             # sourced company fact sheet
 ```
 
 ## The fine print

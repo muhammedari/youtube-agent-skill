@@ -400,7 +400,7 @@ def render(d):
         ident.append(("Trading currency", cur, p["sid"]))
     if fil:
         ident += [("SEC registrant", fil["name"], fil["sid"]), ("Industry (SEC SIC)", fil.get("sic"), fil["sid"]),
-                  ("Country (SEC business address)", fil.get("country"), fil["sid"]),
+                  ("Business address state or country (SEC)", fil.get("country"), fil["sid"]),
                   ("Fiscal year end (MMDD)", fil.get("fy_end"), fil["sid"]),
                   ("SEC match", d.get("sec_match"), None)]
     for k, v, sid in ident:

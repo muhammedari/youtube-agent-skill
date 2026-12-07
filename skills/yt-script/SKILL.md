@@ -28,6 +28,13 @@ python3 hookscore.py --hook "one line"      # score a single one
    read it out loud.
 2. Never invent a number, a result or a source. If a figure would strengthen it and you do not have
    one, ask for it or write the line without it.
+3. **A video about a company starts from its fact sheet.** If there is no
+   `research/<ticker>-<date>/factsheet.md`, run `/yt-research` first. Every number in the script
+   comes from that sheet and keeps its tag in the beat's `[ON SCREEN: ...]` note (`[S2]`,
+   `[DERIVED S1]`), so the source can go on screen and in the description. A `[GUESS]` line is
+   never said as fact. Say it as an opinion ("I think...") or leave it out. Before you hand over,
+   run `python3 ../yt-research/research.py check script.md` on the script. No buy, sell or hold
+   calls, ever.
 
 ## The shape
 

@@ -52,6 +52,21 @@ The tool matches a European ticker to an SEC filer only when the company name ag
 `AD.AS` (Ahold) is never confused with `AD` (an unrelated US company). A match found by
 name alone is tagged `[GUESS]` in the sheet. Confirm it, or pass `--cik`.
 
+## The user's paid sources
+
+The user may have subscriptions (TradingView, TipRanks, a paid research terminal). None of them
+has an API the tool can call, so they are read by hand, after `run`:
+
+1. Open the page for this company in the browser where the user is already signed in. Never
+   type their password or a login code for them. If a page needs a login, ask them to sign in.
+2. Read only what adds something the free sources lack: analyst price targets and ratings,
+   insider and hedge fund moves, chart levels, a written analysis.
+3. Add each page to Sources as a new `[S#]` with its URL, the date, and `(subscription)` after
+   the name. Write the fact in your own words with the tag. Don't paste their text, charts or
+   screenshots into the sheet: that content is theirs, and a script built on it goes public.
+4. Another analyst's opinion is a fact about what they said ("TipRanks shows 24 Buy ratings
+   [S7]"), not a fact about the company. Never turn their view into the script's claim.
+
 ## The tags
 
 - `[S3]`: fetched from source 3 in the Sources list.
